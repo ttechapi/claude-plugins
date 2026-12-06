@@ -17,7 +17,7 @@ Every tool call spends credits from your TTech balance, and each tool's descript
 
 ## Pages
 
-`youtube_search`, `youtube_comments`, `youtube_channel` and `youtube_playlist` return a `continuation` value. For the next page, call the same tool with the same arguments and pass that value unchanged as `token`. Each page is another paid call, so fetch more pages only when the answer needs them.
+`youtube_search`, `youtube_comments`, `youtube_channel` and `youtube_playlist` return a `continuation` value. For the next page, call the same tool with the same arguments and pass that value unchanged as `cursor`. Each page is another paid call, so fetch more pages only when the answer needs them.
 
 ## Trimmed answers
 

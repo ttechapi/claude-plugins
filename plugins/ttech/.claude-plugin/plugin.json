@@ -1,7 +1,7 @@
 {
   "name": "ttech",
   "displayName": "TTech API",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "YouTube, stock market, movie and quote data as read-only tools in Claude Code. Sign in with your TTech account; each tool call spends credits from your TTech balance.",
   "author": {
     "name": "TTech Solutions",
