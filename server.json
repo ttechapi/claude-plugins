@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ttechapi/ttech",
+  "title": "TTech API",
+  "description": "Public YouTube, stock market, movie and quote data for AI assistants. Sign in with Google.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ttechapi.com/ai-agents",
+  "icons": [
+    {
+      "src": "https://ttechapi.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ttechapi.com/mcp"
+    }
+  ]
+}
