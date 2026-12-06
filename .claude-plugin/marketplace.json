@@ -1,0 +1,18 @@
+{
+  "name": "ttech",
+  "owner": {
+    "name": "TTech Solutions",
+    "email": "hello@ttechapi.com",
+    "url": "https://ttechapi.com"
+  },
+  "description": "TTech API for Claude Code: YouTube, stock market, movie and quote data as read-only tools, with OAuth sign-in.",
+  "plugins": [
+    {
+      "name": "ttech",
+      "source": "./plugins/ttech",
+      "description": "Connects the TTech API server (YouTube, stock market, movie and quote data) and adds YouTube research and creator contact skills.",
+      "category": "data",
+      "tags": ["youtube", "transcripts", "comments", "stocks", "movies", "quotes", "mcp"]
+    }
+  ]
+}
