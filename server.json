@@ -3,13 +3,19 @@
   "name": "com.ttechapi/ttech",
   "title": "TTech API",
   "description": "Public YouTube, stock market, movie and quote data for AI assistants. Sign in with Google.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://ttechapi.com/ai-agents",
+  "repository": {
+    "url": "https://github.com/ttechapi/claude-plugins",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://ttechapi.com/logo-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
