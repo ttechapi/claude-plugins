@@ -9,8 +9,9 @@
     "url": "https://ttechapi.com"
   },
   "homepage": "https://ttechapi.com/ai-agents",
-  "keywords": ["youtube", "transcripts", "comments", "creator-contacts", "stocks", "market-data", "movies", "quotes"],
+  "keywords": ["youtube", "transcripts", "comments", "stocks", "market-data", "movies", "quotes"],
   "documentationUrl": "https://ttechapi.com/ai-agents",
   "privacyPolicyUrl": "https://ttechapi.com/privacy",
-  "termsOfServiceUrl": "https://ttechapi.com/terms"
+  "termsOfServiceUrl": "https://ttechapi.com/terms",
+  "license": "MIT"
 }

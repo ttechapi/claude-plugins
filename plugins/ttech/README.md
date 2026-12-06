@@ -7,7 +7,6 @@ Connects Claude Code to the TTech API server at `https://mcp.ttechapi.com/mcp`, 
 - **The TTech API server**: a remote MCP server over HTTP. You sign in with your TTech account through OAuth. No API key goes into any file.
 - **Skills**:
   - `youtube-research`: search, video details, transcripts and comments, with paging and credit use in mind.
-  - `contact-finder`: find channels by keyword, then look up their public contact details.
 
 ## Tools
 
@@ -16,7 +15,6 @@ All tools are read-only.
 | Area | Tools |
 | --- | --- |
 | YouTube | `youtube_search`, `youtube_video`, `youtube_channel`, `youtube_transcript`, `youtube_comments`, `youtube_playlist` |
-| YouTube creator contacts | `youtube_contact_search`, `youtube_channel_contact` |
 | Stock market | `stocks_search`, `stocks_quotes`, `stocks_history`, `stocks_financials`, `stocks_news` |
 | Movies and TV shows | `movies_search`, `movies_title`, `movies_person`, `movies_discover` |
 | Quotes | `quotes_search`, `quotes_random` |

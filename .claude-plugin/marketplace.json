@@ -10,7 +10,7 @@
     {
       "name": "ttech",
       "source": "./plugins/ttech",
-      "description": "Connects the TTech API server (YouTube, stock market, movie and quote data) and adds YouTube research and creator contact skills.",
+      "description": "Connects the TTech API server (YouTube, stock market, movie and quote data) and adds a YouTube research skill.",
       "category": "data",
       "tags": ["youtube", "transcripts", "comments", "stocks", "movies", "quotes", "mcp"]
     }
