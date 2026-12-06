@@ -24,11 +24,11 @@ All tools are read-only.
 1. Install the plugin. In your shell:
 
    ```sh
-   claude plugin marketplace add <owner>/<repo>
+   claude plugin marketplace add ttechapi/claude-plugins
    claude plugin install ttech@ttech
    ```
 
-   Or, inside a Claude Code session (v2.1.275 or later): `/plugin install ttech --marketplace <owner>/<repo>`
+   Or, inside a Claude Code session (v2.1.275 or later): `/plugin install ttech --marketplace ttechapi/claude-plugins`
 2. In Claude Code, run `/mcp`, choose the `ttech` server and sign in.
 3. A TTech page opens in your browser. Sign in with your TTech account and press Allow.
 

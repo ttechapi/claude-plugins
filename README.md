@@ -11,11 +11,11 @@ A Claude Code plugin marketplace from TTech API.
 In your shell:
 
 ```sh
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add ttechapi/claude-plugins
 claude plugin install ttech@ttech
 ```
 
-Or, inside a Claude Code session (v2.1.275 or later): `/plugin install ttech --marketplace <owner>/<repo>`
+Or, inside a Claude Code session (v2.1.275 or later): `/plugin install ttech --marketplace ttechapi/claude-plugins`
 
 Then start Claude Code, run `/mcp`, choose the `ttech` server and sign in with your TTech account.
 
