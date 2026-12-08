@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.ttechapi/ttech",
   "title": "TTech API",
-  "description": "Public YouTube, stock market, movie and quote data for AI assistants. Sign in with Google.",
-  "version": "1.0.1",
+  "description": "Public YouTube, stock market and quote data for AI assistants. Sign in with Google.",
+  "version": "1.0.2",
   "websiteUrl": "https://ttechapi.com/ai-agents",
   "repository": {
     "url": "https://github.com/ttechapi/claude-plugins",

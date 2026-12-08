@@ -1,6 +1,6 @@
 # TTech API
 
-Connects Claude Code to the TTech API server at `https://mcp.ttechapi.com/mcp`, so Claude can read YouTube, stock market, movie and quote data as tools.
+Connects Claude Code to the TTech API server at `https://mcp.ttechapi.com/mcp`, so Claude can read YouTube, stock market and quote data as tools.
 
 ## What the plugin adds
 
@@ -16,7 +16,6 @@ All tools are read-only.
 | --- | --- |
 | YouTube | `youtube_search`, `youtube_video`, `youtube_channel`, `youtube_transcript`, `youtube_comments`, `youtube_playlist` |
 | Stock market | `stocks_search`, `stocks_quotes`, `stocks_history`, `stocks_financials`, `stocks_news` |
-| Movies and TV shows | `movies_search`, `movies_title`, `movies_person`, `movies_discover` |
 | Quotes | `quotes_search`, `quotes_random` |
 
 ## Install and sign in

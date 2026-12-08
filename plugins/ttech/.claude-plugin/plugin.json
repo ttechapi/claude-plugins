@@ -2,7 +2,7 @@
   "name": "ttech",
   "displayName": "TTech API",
   "version": "1.0.1",
-  "description": "YouTube, stock market, movie and quote data as read-only tools in Claude Code. Sign in with your TTech account; each tool call spends credits from your TTech balance.",
+  "description": "YouTube, stock market and quote data as read-only tools in Claude Code. Sign in with your TTech account; each tool call spends credits from your TTech balance.",
   "author": {
     "name": "TTech Solutions",
     "email": "hello@ttechapi.com",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://ttechapi.com/ai-agents",
   "repository": "https://github.com/ttechapi/claude-plugins",
-  "keywords": ["youtube", "transcripts", "comments", "stocks", "market-data", "movies", "quotes"],
+  "keywords": ["youtube", "transcripts", "comments", "stocks", "market-data", "quotes"],
   "documentationUrl": "https://ttechapi.com/ai-agents",
   "privacyPolicyUrl": "https://ttechapi.com/privacy",
   "termsOfServiceUrl": "https://ttechapi.com/terms",

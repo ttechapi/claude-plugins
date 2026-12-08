@@ -4,7 +4,7 @@ A Claude Code plugin marketplace from TTech API.
 
 | Plugin | What it does |
 | --- | --- |
-| [`ttech`](plugins/ttech) | Connects the TTech API server (YouTube, stock market, movie and quote data) and adds a YouTube research skill |
+| [`ttech`](plugins/ttech) | Connects the TTech API server (YouTube, stock market and quote data) and adds a YouTube research skill |
 
 ## Install
 
